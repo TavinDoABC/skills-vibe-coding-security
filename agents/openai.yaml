@@ -1,0 +1,7 @@
+interface:
+  display_name: "Vibe Coding Security"
+  short_description: "Secure build, pentest, and repair playbook"
+  default_prompt: "Use $vibe-coding-security to review or harden an AI-generated system with explicit security controls, abuse tests, and repair steps."
+
+policy:
+  allow_implicit_invocation: true
